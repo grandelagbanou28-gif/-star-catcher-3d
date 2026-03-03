@@ -145,3 +145,4 @@ Three.js est chargé depuis un CDN (cdnjs.cloudflare.com).
 
 Projet libre d'utilisation à des fins éducatives et personnelles.  
 Three.js est sous licence MIT — [three.js license](https://github.com/mrdoob/three.js/blob/dev/LICENSE)# Jeu-kids-3d
+# Jeu-kids-3d
